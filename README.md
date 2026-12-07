@@ -500,4 +500,4 @@ API notes worth knowing:
 
 ## License
 
-[MIT](LICENSE) © 2026 Amir Suleymanov
+[MIT](LICENSE) © 2026 dvarkless

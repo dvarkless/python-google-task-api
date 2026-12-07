@@ -522,4 +522,4 @@ for change in report.changes:
 
 ## Лицензия
 
-[MIT](LICENSE) © 2026 Amir Suleymanov
+[MIT](LICENSE) © 2026 dvarkless
